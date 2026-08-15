@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <main class="calculator" aria-label="Calculator">
+        <div class="display" id="display" aria-live="polite">
+            <div class="expression" id="expression">0</div>
+            <div class="result" id="result">0</div>
+        </div>
+
+        <div class="controls">
+            <div class="row">
+                <button class="btn small" data-action="clear">C</button>
+                <button class="btn small" data-action="back">⌫</button>
+                <button class="btn small" data-value="%">%</button>
+                <button class="btn op" data-value="/">÷</button>
+            </div>
+
+            <div class="row">
+                <button class="btn fn" data-value="sqrt(">√</button>
+                <button class="btn fn" data-value="pow(">xʸ</button>
+                <button class="btn fn" data-value="(">(</button>
+                <button class="btn fn" data-value=")">)</button>
+            </div>
+
+            <div class="row">
+                <button class="btn" data-value="7">7</button>
+                <button class="btn" data-value="8">8</button>
+                <button class="btn" data-value="9">9</button>
+                <button class="btn op" data-value="*">×</button>
+            </div>
+
+            <div class="row">
+                <button class="btn" data-value="4">4</button>
+                <button class="btn" data-value="5">5</button>
+                <button class="btn" data-value="6">6</button>
+                <button class="btn op" data-value="-">−</button>
+            </div>
+
+            <div class="row">
+                <button class="btn" data-value="1">1</button>
+                <button class="btn" data-value="2">2</button>
+                <button class="btn" data-value="3">3</button>
+                <button class="btn op" data-value="+">+</button>
+            </div>
+
+            <div class="row">
+                <button class="btn wide" data-value="0">0</button>
+                <button class="btn" data-value=".">.</button>
+                <button class="btn eq" data-action="equals">=</button>
+            </div>
+
+            <div class="row extras">
+                <button class="btn small" data-action="mem-clear">MC</button>
+                <button class="btn small" data-action="mem-recall">MR</button>
+                <button class="btn small" data-action="mem-add">M+</button>
+                <button class="btn small" data-action="mem-sub">M-</button>
+            </div>
+
+            <div class="row extras">
+                <button class="btn small" data-value="sin(">sin</button>
+                <button class="btn small" data-value="cos(">cos</button>
+                <button class="btn small" data-value="tan(">tan</button>
+                <button class="btn small" data-value="log(">log</button>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <label><input type="checkbox" id="degrees"> Degrees</label>
+        </div>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
